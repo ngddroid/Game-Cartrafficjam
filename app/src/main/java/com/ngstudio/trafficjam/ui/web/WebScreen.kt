@@ -58,13 +58,10 @@ private fun localFor(url: String) =
 fun WebScreen(doc: String, onBack: () -> Unit) {
     val startUrl = if (doc == "terms") LIVE_TERMS else LIVE_PRIVACY
     var title by remember { mutableStateOf(titleFor(startUrl)) }
-    var webView by remember { mutableStateOf<WebView?>(null) }
 
-    fun back() {
-        val wv = webView
-        if (wv != null && wv.canGoBack()) wv.goBack() else onBack()
-    }
-    BackHandler { back() }
+    // Back always returns to the Settings screen, even after following the
+    // Privacy Policy <-> Terms cross-link inside the WebView.
+    BackHandler { onBack() }
 
     Column(Modifier.fillMaxSize().background(Sunset.SkyBottom)) {
         Box(
@@ -74,7 +71,7 @@ fun WebScreen(doc: String, onBack: () -> Unit) {
                 .statusBarsPadding()
                 .padding(horizontal = 10.dp, vertical = 8.dp),
         ) {
-            RoundButton(onClick = { back() }, modifier = Modifier.align(Alignment.CenterStart), size = 44.dp) {
+            RoundButton(onClick = { onBack() }, modifier = Modifier.align(Alignment.CenterStart), size = 44.dp) {
                 Icon(Icons.AutoMirrored.Filled.ArrowBack, null, tint = Color.White)
             }
             OutlinedText(title, Modifier.align(Alignment.Center), style = GameText.Title, fontSize = 24.sp, strokeWidth = 6f, outline = Sunset.Outline)
@@ -82,7 +79,6 @@ fun WebScreen(doc: String, onBack: () -> Unit) {
         AndroidView(
             factory = { ctx ->
                 WebView(ctx).apply {
-                    webView = this
                     setBackgroundColor(android.graphics.Color.parseColor("#E94F6A"))
                     settings.javaScriptEnabled = true
                     settings.allowFileAccess = true
