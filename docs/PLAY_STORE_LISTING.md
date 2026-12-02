@@ -47,7 +47,7 @@ If you enjoy parking jam games, car escape puzzles, unblock games or sorting puz
 
 Can you clear every jam? Download now and start driving!
 
-Questions or feedback? Write to us at store.ngdtechnolab@gmail.com
+Questions or feedback? Write to us at ngstudio.vihaan@gmail.com
 ```
 
 ## Category
@@ -72,9 +72,9 @@ Welcome to Traffic Jam: Car Escape Puzzle!
 • Boosters, daily rewards and car skins
 • Daily reminders so you never miss your reward
 
-Thanks for playing! Send us your feedback at store.ngdtechnolab@gmail.com
+Thanks for playing! Send us your feedback at ngstudio.vihaan@gmail.com
 ```
 
 ## Contact details
-- **Email:** store.ngdtechnolab@gmail.com
+- **Email:** ngstudio.vihaan@gmail.com
 - **Privacy policy URL:** required by Play Console. Host `app/src/main/assets/privacy_policy.html` on a public web page and paste that URL here.
