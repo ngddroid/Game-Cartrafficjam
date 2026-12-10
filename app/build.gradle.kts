@@ -6,13 +6,13 @@ plugins {
 }
 
 android {
-    namespace = "com.ngstudio.trafficjam"
+    namespace = "com.ngstudio.carout"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.ngstudio.trafficjam"
+        applicationId = "com.ngstudio.carout"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

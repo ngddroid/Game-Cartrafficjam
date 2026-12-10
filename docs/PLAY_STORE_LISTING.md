@@ -1,29 +1,29 @@
-# Google Play Store Listing – Traffic Jam: Car Escape Puzzle
+# Google Play Store Listing – Car Out: Parking Jam Puzzle
 
 Copy each section into Play Console → Grow users → Store presence → Main store listing.
 
-## App name (30/30)
+## App name (27/30)
 ```
-Traffic Jam: Car Escape Puzzle
-```
-
-## Short description (72/80)
-```
-Tap cars out of the jam! Relaxing car parking puzzle with 20,000 levels.
+Car Out: Parking Jam Puzzle
 ```
 
-## Full description (1877/4000)
+## Short description (71/80)
 ```
-Traffic Jam: Car Escape Puzzle is a relaxing car parking puzzle. Tap a car and it drives off the way its arrow points, but only if the road is clear. Plan your moves, clear the traffic jam and get every car out of the lot!
+Drive cars out, sort the colors, clear the jam! 20,000 parking puzzles.
+```
+
+## Full description (≈1,950/4,000)
+```
+Car Out: Parking Jam Puzzle is a relaxing car parking puzzle. Tap a car and it drives off the way its arrow points, but only if the road ahead is clear. Plan your moves, sort the colors, clear the jam and get every car out of the lot!
 
 🚗 HOW TO PLAY
-• Every vehicle drives in the direction of its arrow
-• Tap a car with a clear road and it zooms away
-• Blocked cars bump into each other, so think before you tap
-• Park cars and buses to pick up the passengers of the same color
-• Clear the whole lot to win the level and earn stars
+• Every car, van and bus drives in the direction of its arrow
+• Tap a car with a clear road and it zooms out to a parking spot
+• Blocked cars bump and bounce back, so think before you tap
+• Park cars and buses to pick up the riders of the same color
+• Clear the whole lot to win the level and earn up to 3 stars
 
-🧩 4 WAYS TO PLAY
+🧩 4 WAYS TO PLAY – 20,000 LEVELS
 • Classic – Unblock the parking lot and match every rider to a car of their color
 • Crowd Loop – A giant crowd circles the ring. Park big buses and fill them up
 • Pixel Crowd – The picture is made of people. Send buses and peel it layer by layer
@@ -41,11 +41,11 @@ Traffic Jam: Car Escape Puzzle is a relaxing car parking puzzle. Tap a car and i
 • Play offline, anytime, anywhere
 
 🧠 TRAIN YOUR BRAIN
-Every jam is a small logic puzzle. Plan the right order of moves, think a few steps ahead and watch the cars escape one by one. Easy to learn, satisfying to master and perfect for a quick break.
+Every jam is a small logic puzzle. Plan the right order of moves, think a few steps ahead and watch the cars drive out one by one. Easy to learn, satisfying to master and perfect for a quick break.
 
-If you enjoy parking jam games, car escape puzzles, unblock games or sorting puzzles, you'll love clearing the lot in Traffic Jam: Car Escape Puzzle.
+If you enjoy parking jam games, car sort puzzles, unblock games or color-sorting puzzles, you'll love clearing the lot in Car Out: Parking Jam Puzzle.
 
-Can you clear every jam? Download now and start driving!
+Can you get every car out? Download now and start driving!
 
 Questions or feedback? Write to us at store.ngdtechnolab@gmail.com
 ```
@@ -63,12 +63,12 @@ Questions or feedback? Write to us at store.ngdtechnolab@gmail.com
 
 Choose the closest matches from Play Console's tag list if a name differs slightly.
 
-## Release notes – version 1.0 (299/500)
+## Release notes – version 1.1 (291/500)
 ```
-Welcome to Traffic Jam: Car Escape Puzzle!
+Welcome to Car Out: Parking Jam Puzzle!
 
 • 4 game modes: Classic, Crowd Loop, Pixel Crowd and Sand Sweep
-• 5,000 levels in every mode
+• 5,000 levels in every mode – 20,000 puzzles in all
 • Boosters, daily rewards and car skins
 • Daily reminders so you never miss your reward
 
@@ -79,4 +79,4 @@ Thanks for playing! Send us your feedback at store.ngdtechnolab@gmail.com
 - **Developer:** NGENDEV TECHNOLABS LLP, 1213, R K Prime, 12th, Near Nana Mava Circle, 150 Feet Ring Road, Rajkot, Gujarat 360005, India
 - **Phone:** +91 90237 85087
 - **Email:** store.ngdtechnolab@gmail.com
-- **Privacy policy URL:** required by Play Console. Host `app/src/main/assets/privacy_policy.html` on a public web page and paste that URL here.
+- **Privacy policy URL:** required by Play Console. Host the `app/src/main/assets/legal/` folder (index.html, privacy_policy.html, terms_conditions.html, legal.css, fonts, logos) on a public web page and paste the privacy_policy.html URL here.
