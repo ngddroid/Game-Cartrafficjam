@@ -79,4 +79,4 @@ Thanks for playing! Send us your feedback at store.ngdtechnolab@gmail.com
 - **Developer:** NGENDEV TECHNOLABS LLP, 1213, R K Prime, 12th, Near Nana Mava Circle, 150 Feet Ring Road, Rajkot, Gujarat 360005, India
 - **Phone:** +91 90237 85087
 - **Email:** store.ngdtechnolab@gmail.com
-- **Privacy policy URL:** required by Play Console. Host the `app/src/main/assets/legal/` folder (index.html, privacy_policy.html, terms_conditions.html, legal.css, fonts, logos) on a public web page and paste the privacy_policy.html URL here.
+- **Privacy policy URL:** required by Play Console. Host the `app/src/main/assets/legal/` folder (index.html, privacy_policy.html, terms_of_condition.html, 404.html, app_logo.webp, ng_studio_logo.png) on a public web page and paste the privacy_policy.html URL here.

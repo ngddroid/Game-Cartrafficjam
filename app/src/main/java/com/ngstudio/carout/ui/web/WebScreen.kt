@@ -46,7 +46,7 @@ private fun titleFor(url: String) = if (isTerms(url)) "Terms of Service" else "P
 
 /** The bundled copy to fall back to when the matching live page cannot load. */
 private fun localFor(url: String) =
-    "file:///android_asset/legal/" + if (isTerms(url)) "terms_conditions.html" else "privacy_policy.html"
+    "file:///android_asset/legal/" + if (isTerms(url)) "terms_of_condition.html" else "privacy_policy.html"
 
 /**
  * Shows the Privacy Policy / Terms. It loads the live web page first and quietly falls back to the

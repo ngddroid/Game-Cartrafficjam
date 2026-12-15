@@ -1,58 +1,137 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Car Out: Parking Jam Puzzle</title>
-  <meta name="description" content="Car Out: Parking Jam Puzzle: tap cars out of the jam, sort the colors and clear the lot across 4 modes and 20,000 levels. By NG Studio.">
-  <link rel="icon" type="image/png" href="app_logo.png">
-  <link rel="stylesheet" href="legal.css">
-</head>
-<body>
-<main class="page home">
+  <meta name="description" content="Car Out: Parking Jam Puzzle" />
 
-  <header class="sign">
-    <span class="suit tl">&#x1F697;</span><span class="suit tr">&#x1F6A6;</span>
-    <span class="suit bl">&#x1F6A7;</span><span class="suit br">&#x1F68C;</span>
-    <span class="brand">NG Studio</span>
+  <style>
+    :root{
+      --bg:#fff;
+      --muted:#666;
+      --max:920px
+    }
+
+    body{
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      margin:0;
+      background:linear-gradient(180deg,#fff 0%,#fbfbff 100%);
+      color:#111
+    }
+
+    header{
+      padding:28px 18px;
+      border-bottom:1px solid #eee;
+      text-align:center;
+    }
+
+    .container{
+      max-width:var(--max);
+      margin:28px auto;
+      padding:0 18px;
+      text-align:center;
+    }
+
+    h1{font-size:22px;margin:0 0 8px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+
+    /* Banner */
+    .banner img{
+      width:100%;
+      max-width:600px;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      margin-top:10px;
+    }
+
+    /* Buttons row */
+    .btn-group{
+      margin-top:30px;
+      display:flex;
+      justify-content:center;
+      gap:16px;
+      flex-wrap:wrap;
+    }
+
+    /* iOS style buttons */
+    .store-btn{
+      flex:1;
+      min-width:160px;
+      max-width:260px;
+
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+
+      padding:16px 20px;
+      font-size:18px;
+      font-weight:600;
+      color:#111;
+      text-decoration:none;
+
+      border-radius:22px;
+      background:linear-gradient(180deg,#f7f7f7,#eaeaea);
+      border:1px solid #e3e3e3;
+
+      box-shadow:
+        0 6px 20px rgba(0,0,0,0.08),
+        inset 0 1px 0 rgba(255,255,255,0.9);
+
+      transition:0.2s;
+    }
+
+    .store-btn:hover{
+      transform:translateY(-2px);
+      box-shadow:
+        0 10px 24px rgba(0,0,0,0.12),
+        inset 0 1px 0 rgba(255,255,255,1);
+    }
+
+    .store-btn:active{
+      transform:scale(0.97);
+    }
+
+    @media (max-width:520px){
+      h1{font-size:18px}
+      .store-btn{
+        font-size:16px;
+        padding:14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
     <h1>Car Out: Parking Jam Puzzle</h1>
-    <span class="effective">Parking jam puzzles &middot; 4 modes</span>
+    <p class="lead">Effective Date: <strong>26 November 2026</strong></p>
   </header>
 
-  <img class="app-logo" src="app_logo.png" alt="Car Out: Parking Jam Puzzle" width="168" height="168">
+  <main class="container">
 
-  <p class="lead">Tap a car and it drives out the way its arrow points &mdash; but only if the road ahead is clear. Park cars and buses so riders of the same color can hop aboard, plan your moves and get every car out of the lot. Four ways to play, 20,000 levels and a lot full of cute toy cars waiting to escape the jam.</p>
+    <!-- Banner -->
+    <div class="banner">
+      <img src="app_logo.webp" alt="Car Out: Parking Jam Puzzle">
+    </div>
 
-  <ul class="games">
-    <li>20,000 levels</li>
-    <li>4 game modes</li>
-    <li>Classic</li>
-    <li>Crowd Loop</li>
-    <li>Pixel Crowd</li>
-    <li>Sand Sweep</li>
-    <li>50 worlds</li>
-    <li>Boosters</li>
-    <li>Daily rewards</li>
-    <li>Car skins</li>
-    <li>Plays offline</li>
-  </ul>
+    <!-- Buttons -->
+    <div class="btn-group">
 
-  <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.ngstudio.carout" target="_blank" rel="noopener">&#9654; Get it on Google Play</a>
+      <a href="https://play.google.com/store/apps/details?id=com.ngstudio.carout"
+         target="_blank"
+         class="store-btn">
+        🤖 Android
+      </a>
 
-  <p class="legal-links">
-    <a href="privacy_policy.html">Privacy Policy</a> &middot;
-    <a href="terms_conditions.html">Terms &amp; Conditions</a>
-  </p>
+    </div>
 
-  <div class="suits-row" aria-hidden="true">~</div>
+  </main>
 
-  <div class="powered">
-    <span class="powered-label">Provided by</span>
-    <img class="powered-logo" src="ng_studio_logo.webp" alt="NG Studio" width="112" height="112">
-    <p class="legal-links">NG Studio &middot; NGENDEV TECHNOLABS LLP (NGD Technolab)</p>
-  </div>
+  <!-- Hidden app-ads.txt link (no UI, same as your example) -->
+  <a href="app-ads.txt" style="display:none;"></a>
 
-</main>
 </body>
 </html>
